@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Jet Grocery Kart — Store Admin Dashboard</title>
+  <link rel="icon" href="/icons/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0b5d3b;
+      --primary-dark: #07422a;
+      --primary-light: #e8f5ee;
+      --bg: #f3f5f4;
+      --surface: #ffffff;
+      --text: #16221b;
+      --muted: #5d6b63;
+      --border: #e1e6e2;
+      --danger: #dc2626;
+      --sidebar: #0e2419;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; background: var(--bg); color: var(--text); }
+    button, input, select, textarea { font-family: inherit; }
+    .ico { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+
+    /* Login */
+    .login-wrap { min-height: 100vh; display: grid; place-items: center; padding: 20px; background: linear-gradient(135deg, #0b5d3b 0%, #0e2419 100%); }
+    .login-card { width: min(410px, 100%); background: #fff; border-radius: 20px; padding: 30px 28px; box-shadow: 0 20px 50px rgba(0,0,0,0.25); }
+    .login-head { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+    .login-head img { width: 44px; height: 44px; border-radius: 10px; object-fit: cover; }
+    .login-head h1 { margin: 0; font-size: 20px; font-weight: 800; }
+    .login-head p { margin: 2px 0 0; font-size: 12.5px; color: var(--muted); }
+
+    /* Layout */
+    .adm-shell { display: flex; min-height: 100vh; }
+    .sidebar { width: 250px; background: var(--sidebar); color: #d8e5dd; display: flex; flex-direction: column; padding: 18px 14px; flex-shrink: 0; }
+    .sb-brand { display: flex; align-items: center; gap: 10px; padding: 4px 8px 16px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .sb-brand img { width: 34px; height: 34px; border-radius: 8px; }
+    .sb-brand strong { font-size: 16px; color: #fff; }
+    .sb-store { margin: 14px 0; }
+    .sb-store label { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.6px; color: #8da698; margin-bottom: 5px; }
+    .sb-store select { width: 100%; padding: 8px 10px; border-radius: 9px; border: 1px solid rgba(255,255,255,0.15); background: rgba(255,255,255,0.08); color: #fff; font-size: 13px; }
+    .sb-store select option { color: #16221b; background: #fff; }
+
+    .sb-nav { display: flex; flex-direction: column; gap: 4px; flex: 1; }
+    .sb-btn { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 10px; border: none; background: transparent; color: #c5d6cc; font-size: 13.5px; font-weight: 600; cursor: pointer; text-align: left; }
+    .sb-btn:hover { background: rgba(255,255,255,0.08); color: #fff; }
+    .sb-btn.active { background: var(--primary); color: #fff; }
+    .sb-foot { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 12px; display: flex; flex-direction: column; gap: 6px; }
+
+    .main-col { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+    .topbar { background: var(--surface); border-bottom: 1px solid var(--border); padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .topbar h2 { margin: 0; font-size: 18px; font-weight: 800; }
+    .content { padding: 22px 24px; max-width: 1300px; width: 100%; }
+
+    /* Cards & Controls */
+    .stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 14px; margin-bottom: 22px; }
+    .stat-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; }
+    .stat-card small { color: var(--muted); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; }
+    .stat-card strong { display: block; font-size: 26px; margin-top: 6px; color: var(--primary); font-weight: 800; }
+
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px; margin-bottom: 18px; }
+    .card h3 { margin: 0 0 12px; font-size: 16px; font-weight: 800; }
+
+    .fgroup { display: flex; flex-direction: column; gap: 5px; margin-bottom: 12px; }
+    .fgroup label { font-size: 12.5px; font-weight: 700; color: var(--muted); }
+    .fgroup input, .fgroup select, .fgroup textarea, .inp { padding: 9px 12px; border: 1px solid var(--border); border-radius: 9px; font-size: 13.5px; background: #fff; color: var(--text); }
+    .btn { display: inline-flex; align-items: center; gap: 7px; padding: 9px 15px; border-radius: 9px; border: 1px solid var(--border); background: #fff; font-size: 13px; font-weight: 700; cursor: pointer; color: var(--text); }
+    .btn.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .btn.primary:hover { background: var(--primary-dark); }
+    .btn.danger { color: var(--danger); border-color: #fecaca; background: #fef2f2; }
+    .btn.sm { padding: 6px 10px; font-size: 12px; }
+
+    .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px; }
+    .badge { display: inline-block; padding: 3px 9px; border-radius: 99px; font-size: 11.5px; font-weight: 700; background: var(--primary-light); color: var(--primary-dark); }
+    .badge.warn { background: #fef3c7; color: #92400e; }
+    .badge.danger { background: #fee2e2; color: #991b1b; }
+
+    .tbl-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td { padding: 11px 14px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: middle; }
+    th { background: #f8faf9; font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; color: var(--muted); font-weight: 800; }
+    tr:last-child td { border-bottom: none; }
+
+    .modal-bg { position: fixed; inset: 0; background: rgba(10, 20, 14, 0.55); z-index: 80; display: none; align-items: center; justify-content: center; padding: 16px; }
+    .modal-bg.open { display: flex; }
+    .modal { width: min(620px, 100%); max-height: 90vh; overflow-y: auto; background: #fff; border-radius: 16px; padding: 22px; }
+
+    #toast { position: fixed; bottom: 24px; right: 24px; background: #16221b; color: #fff; padding: 10px 18px; border-radius: 999px; font-size: 13px; font-weight: 600; z-index: 95; opacity: 0; pointer-events: none; transition: opacity 0.2s; }
+    #toast.show { opacity: 1; }
+
+    @media (max-width: 860px) {
+      .adm-shell { flex-direction: column; }
+      .sidebar { width: 100%; }
+      .sb-nav { flex-direction: row; flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Login Screen (No prefilled credentials) -->
+  <div class="login-wrap" id="loginScreen">
+    <form class="login-card" id="loginForm" autocomplete="off">
+      <div class="login-head">
+        <img src="/images/logo.webp" alt="Jet Grocery Kart">
+        <div>
+          <h1>Admin Sign In</h1>
+          <p>Jet Grocery Kart Control Panel</p>
+        </div>
+      </div>
+      <div class="fgroup">
+        <label for="admEmail">Admin Email</label>
+        <input id="admEmail" type="email" value="" placeholder="Enter admin email" required autocomplete="off">
+      </div>
+      <div class="fgroup">
+        <label for="admPass">Password</label>
+        <input id="admPass" type="password" value="" placeholder="Enter password" required autocomplete="new-password">
+      </div>
+      <button id="admLoginBtn" class="btn primary" type="submit" style="width:100%;justify-content:center;padding:11px;margin-top:6px">
+        Sign In to Dashboard
+      </button>
+      <p id="admErr" style="color:#dc2626;font-size:13px;margin:10px 0 0;min-height:18px"></p>
+    </form>
+  </div>
+
+  <!-- Dashboard Shell -->
+  <div class="adm-shell" id="admShell" style="display:none">
+    <aside class="sidebar">
+      <div class="sb-brand">
+        <img src="/images/logo.webp" alt="Jet Grocery Kart">
+        <strong>Jet Grocery Kart</strong>
+      </div>
+      <div class="sb-store">
+        <label>Active Store Tenant</label>
+        <select id="storeSwitch"></select>
+      </div>
+      <nav class="sb-nav" id="sbNav">
+        <button class="sb-btn active" data-tab="overview" type="button">
+          <svg class="ico" viewBox="0 0 24 24"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
+          Overview
+        </button>
+        <button class="sb-btn" data-tab="orders" type="button">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg>
+          Orders
+        </button>
+        <button class="sb-btn" data-tab="products" type="button">
+          <svg class="ico" viewBox="0 0 24 24"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+          Products
+        </button>
+        <button class="sb-btn" data-tab="categories" type="button">
+          <svg class="ico" viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+          Categories
+        </button>
+        <button class="sb-btn" data-tab="marketing" type="button">
+          <svg class="ico" viewBox="0 0 24 24"><rect width="18" height="14" x="3" y="5" rx="2"/><path d="m3 15 5-5 4 4 3-3 6 6"/></svg>
+          Banners &amp; Kits
+        </button>
+        <button class="sb-btn" data-tab="coupons" type="button">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M12 2H2v10l9.29 9.29c.94.94 2.48.94 3.42 0l6.58-6.58c.94-.94.94-2.48 0-3.42L12 2Z"/><path d="M7 7h.01"/></svg>
+          Coupons
+        </button>
+        <button class="sb-btn" data-tab="customers" type="button">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Customers
+        </button>
+        <button class="sb-btn" data-tab="settings" type="button">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+          Store Settings
+        </button>
+      </nav>
+      <div class="sb-foot">
+        <a href="/" class="sb-btn" style="text-decoration:none">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>
+          View Storefront
+        </a>
+        <button id="admLogoutBtn" class="sb-btn" type="button" style="color:#fca5a5">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" x2="9" y1="12" y2="12"/></svg>
+          Sign Out
+        </button>
+      </div>
+    </aside>
+
+    <div class="main-col">
+      <header class="topbar">
+        <h2 id="pageTitle">Dashboard Overview</h2>
+        <span id="adminUserLabel" class="badge">Admin</span>
+      </header>
+      <main class="content" id="tabContent"></main>
+    </div>
+  </div>
+
+  <!-- Admin Modal -->
+  <div class="modal-bg" id="admModalBg">
+    <div class="modal" id="admModalBody"></div>
+  </div>
+
+  <div id="toast"></div>
+  <script src="/admin.js?v=4"></script>
+</body>
+</html>

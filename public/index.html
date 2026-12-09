@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Jet Grocery Kart — Fresh Groceries, Spices &amp; Ayurveda Delivered Same Day</title>
+  <meta name="description" content="Order groceries, oil & ghee, spices, dry fruits, snacks, personal care, and Ayurveda online from Jet Grocery Kart. Same-day delivery & cash on delivery.">
+  <meta name="theme-color" content="#0B5D3B">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=9">
+</head>
+<body>
+  <header id="hdr">
+    <div class="wrap">
+      <div class="htop">
+        <a href="#home" class="logo" id="logoLink">
+          <img src="/images/logo.webp" alt="Jet Grocery Kart" class="logo-img" width="40" height="40">
+          <span id="storeTitle">Jet Grocery Kart</span>
+        </a>
+
+        <button class="loc-btn" id="locBtn" type="button">
+          <strong>Your Location</strong>
+          <span id="cityLabel">Detecting...</span>
+        </button>
+
+        <div class="search-box">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="searchInput" type="search" placeholder="Search atta, oil, ghee, spices, dry fruits..." autocomplete="off">
+          <button class="icon-btn" id="micBtn" type="button" title="Voice Search">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
+          </button>
+        </div>
+
+        <nav class="dnav">
+          <a href="#home" data-route="home">Home</a>
+          <a href="#categories" data-route="categories">Categories</a>
+          <a href="#combos" data-route="combos">Ration Kits</a>
+          <a href="#deals" data-route="deals">Offers</a>
+          <a href="#orders" data-route="orders">My Orders</a>
+        </nav>
+
+        <div class="hactions">
+          <button class="pill-btn" id="accountBtn" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> <span id="accountLabel">Login</span></button>
+          <button class="pill-btn primary" id="cartBtn" type="button"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg> Cart <span class="cart-badge" id="cartCount">0</span></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="wrap">
+    <div style="padding:40px 0;text-align:center;color:#5d6b63">Loading Jet Grocery Kart...</div>
+  </main>
+
+  <footer class="jgk-footer">
+    <div class="wrap">
+      <div class="foot-desktop-grid">
+        <div class="foot-brand">
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px">
+            <img src="/images/logo.webp" alt="Jet Grocery Kart" style="width:38px;height:38px;border-radius:8px;background:#fff;padding:2px">
+            <h4 style="margin:0" id="footBrandTitle">Jet Grocery Kart</h4>
+          </div>
+          <p class="foot-desc">Fresh groceries, staples, pure oils &amp; ghee, spices, dry fruits, and Ayurveda delivered same day.</p>
+          <p class="foot-meta">Same-Day Delivery &bull; Cash on Delivery &bull; UPI</p>
+        </div>
+
+        <div>
+          <h4>Shop</h4>
+          <div class="foot-shop-grid">
+            <div class="foot-col">
+              <a href="#cat:grocery">Grocery &amp; Staples</a>
+              <a href="#cat:oil-ghee">Oil &amp; Ghee</a>
+              <a href="#cat:spices">Spices &amp; Masala</a>
+              <a href="#cat:dry-fruits">Dry Fruits, Nuts &amp; Seeds</a>
+            </div>
+            <div class="foot-col">
+              <a href="#cat:snacks">Snacks &amp; Breakfast</a>
+              <a href="#cat:ayurveda">Ayurveda</a>
+              <a href="#cat:personal">Personal Care</a>
+              <a href="#cat:home-care">Home Care</a>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h4>Help</h4>
+          <div class="foot-col">
+            <a href="/contact">Contact &amp; FAQ</a>
+            <a href="/returns">Returns &amp; refunds</a>
+            <a href="#deals">Offers</a>
+            <a href="/about">About us</a>
+            <a href="/privacy">Privacy policy</a>
+            <a href="/terms">Terms &amp; conditions</a>
+            <a href="/delete-account">Delete account</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Visit us</h4>
+          <div class="foot-visit">
+            <p id="footAddress">AT POST KORADGAON, KORADGAON,<br>PATHARDI, AHMEDNAGAR - 414102</p>
+            <p id="footGst">GST No: 27AOOPU0367C1ZQ</p>
+            <p id="footHours">9 AM – 8 PM · all 7 days</p>
+            <p id="footPhone">+91 98765 43210</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="foot-bottom">
+        <span>&copy; 2026 <span id="footStoreName">Jet Grocery Kart</span>. All rights reserved. UB Kirana &amp; Dryfruits.</span>
+        <span>Pune &amp; Nearby Areas &bull; GSTIN: 27AOOPU0367C1ZQ</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Nav -->
+  <nav id="bnav">
+    <button type="button" data-route="home"><svg class="ico" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span>Home</span></button>
+    <button type="button" data-route="categories"><svg class="ico" viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg><span>Categories</span></button>
+    <button type="button" data-route="deals"><svg class="ico" viewBox="0 0 24 24"><path d="M12 2H2v10l9.29 9.29c.94.94 2.48.94 3.42 0l6.58-6.58c.94-.94.94-2.48 0-3.42L12 2Z"/><path d="M7 7h.01"/></svg><span>Offers</span></button>
+    <button type="button" data-route="orders"><svg class="ico" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg><span>Orders</span></button>
+    <button type="button" id="bnavCart"><svg class="ico" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg><span>Cart</span></button>
+  </nav>
+
+  <!-- Cart & Checkout Drawer -->
+  <div class="drawer-bg" id="cartDrawerBg">
+    <div class="drawer" role="dialog" aria-label="Shopping Cart">
+      <div class="drawer-head">
+        <h3 id="drawerTitle">Your Cart</h3>
+        <button class="icon-btn" id="closeDrawerBtn" type="button" style="font-size:20px">✕</button>
+      </div>
+      <div class="drawer-body" id="drawerBody"></div>
+      <div class="drawer-foot" id="drawerFoot"></div>
+    </div>
+  </div>
+
+  <!-- Generic Modal (Product Detail / Login / City Picker) -->
+  <div class="modal-bg" id="modalBg">
+    <div class="modal" role="dialog" aria-modal="true">
+      <button class="modal-close" id="closeModalBtn" type="button">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <div id="toast"></div>
+
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js" defer></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js" defer></script>
+  <script src="/app.js?v=10" defer></script>
+</body>
+</html>

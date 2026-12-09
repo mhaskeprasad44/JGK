@@ -1,0 +1,14 @@
+{
+  "name": "Jet Grocery Kart — Fresh Groceries & Daily Needs",
+  "short_name": "Jet Grocery Kart",
+  "description": "Order groceries, oil & ghee, spices, dry fruits, and Ayurveda delivered same day.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0B5D3B",
+  "theme_color": "#0B5D3B",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

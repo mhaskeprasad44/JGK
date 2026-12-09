@@ -1,0 +1,153 @@
+[
+  {
+    "url": "https://jgkkiranastore.com/",
+    "path": "/",
+    "lastmod": "",
+    "title": "JGK Kirana Store — Jodhpur ka apna kirana store",
+    "meta_description": "Order groceries, oil & ghee, masale, dry fruits and Ayurveda from JGK Kirana Store, Nai Sarak, Jodhpur. Same-day delivery, cash on delivery.",
+    "canonical": "https://jgkkiranastore.com/",
+    "headings": [],
+    "text_content": "Getting your store ready…",
+    "html": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<link rel=\"preload\" href=\"/logo.webp\" as=\"image\">\n<link rel=\"preload\" href=\"/jodhpur.webp\" as=\"image\">\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content\">\n<title>JGK Kirana Store — Jodhpur ka apna kirana store</title>\n<meta name=\"description\" content=\"Order groceries, oil & ghee, masale, dry fruits and Ayurveda from JGK Kirana Store, Nai Sarak, Jodhpur. Same-day delivery, cash on delivery.\">\n<meta name=\"theme-color\" content=\"#0B5D3B\">\n<link rel=\"manifest\" href=\"/manifest.webmanifest\">\n<link rel=\"icon\" href=\"/icons/favicon.png\" type=\"image/png\">\n<link rel=\"apple-touch-icon\" href=\"/icons/apple-touch-icon.png\">\n<meta name=\"apple-mobile-web-app-capable\" content=\"yes\">\n<meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black-translucent\">\n<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n<link href=\"https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@500;600;700&display=swap\" rel=\"stylesheet\">\n<link rel=\"stylesheet\" href=\"/app.css\">\n<link rel=\"stylesheet\" href=\"/meera.css?v=82\">\n<link rel=\"canonical\" href=\"https://jgkkiranastore.com/\">\n\n\n\n\n</head>\n<body>\n<script>if(/JGKCustomerApp/.test(navigator.userAgent))document.documentElement.className+=' inapp sp-app'</script>\n<div id=\"splash\"><i class=\"sp-sun\"></i><div class=\"lg\"><div class=\"lgc\"><img src=\"/logo.webp\" alt=\"JGK\" width=\"640\" height=\"345\" onerror=\"this.onerror=null;this.src='/logo.png'\"></div>\n <b>JGK Kirana Store</b><small>Jodhpur ka apna kirana</small></div><img class=\"sp-city\" src=\"/jodhpur.webp\" alt=\"\" width=\"1080\" height=\"560\"></div>\n<header id=\"hdr\">\n <div class=\"wrap\">\n  <div class=\"htop\">\n   <a href=\"#home\" class=\"logo\" aria-label=\"JGK home\"><img src=\"/logo.webp\" alt=\"JGK\" width=\"640\" height=\"345\" onerror=\"this.onerror=null;this.src='/logo.png'\"></a>\n   <button class=\"dloc\" data-a=\"pin\"><span class=\"dl1\" id=\"dl1\">Delivery today</span><span class=\"dl2\" id=\"dl2\"></span></button>\n   <nav class=\"dnav\"><a href=\"#categories\">Categories</a><a href=\"#combos\">Ration Kits</a><a href=\"#offers\">Offers</a><a href=\"#orders\">My Orders</a><a href=\"#help\">Help</a></nav>\n   <a href=\"#account\" class=\"hicon\" aria-label=\"Account\" id=\"hacc\"></a>\n   <a href=\"#cart\" class=\"hicon hcart\" aria-label=\"Cart\" id=\"hcartb\"><i id=\"hcount\"></i></a>\n  </div>\n  <div class=\"srow\"><a href=\"#search\" class=\"sbar\" id=\"sbar\"><span id=\"sic\"></span><span class=\"stx\">Search <b id=\"sph\">\"atta\"</b></span></a><a href=\"#brand\" class=\"bpill\" id=\"bpill\" hidden></a></div>\n </div>\n</header>\n<main id=\"app\" class=\"wrap\"><div class=\"skel\" aria-hidden=\"true\">\n <div class=\"sk sk-ban\"><img src=\"/logo.webp\" alt=\"\" width=\"640\" height=\"345\"><i></i><i></i><i></i></div>\n <div class=\"sk-dots\"><b></b><b></b><b></b></div>\n <div class=\"sk-line w40\"></div>\n <div class=\"sk-cats\"><div><span class=\"sk\"></span><i class=\"sk-line\"></i></div><div><span class=\"sk\"></span><i class=\"sk-line\"></i></div><div><span class=\"sk\"></span><i class=\"sk-line\"></i></div><div><span class=\"sk\"></span><i class=\"sk-line\"></i></div></div>\n <div class=\"sk-line w55\"></div>\n <div class=\"sk-cards\"><div><span class=\"sk sk-img\"><em></em></span><i class=\"sk-line\"></i><i class=\"sk-line w60\"></i><i class=\"sk-line w35 g\"></i></div><div><span class=\"sk sk-img\"><em></em></span><i class=\"sk-line\"></i><i class=\"sk-line w60\"></i><i class=\"sk-line w35 g\"></i></div><div><span class=\"sk sk-img\"><em></em></span><i class=\"sk-line\"></i><i class=\"sk-line w60\"></i><i class=\"sk-line w35 g\"></i></div></div>\n <p class=\"sk-msg\"><span></span>Getting your store ready…</p></div></main>\n<div id=\"cartbar\"></div>\n<nav id=\"bnav\"></nav>\n<div id=\"sw\"><div class=\"bg\" data-a=\"close\"></div><div class=\"sheet\" id=\"sheet\"></div></div>\n<div id=\"toast\"></div>\n<script src=\"/app.js\"></script>\n<script src=\"/meera.js?v=82\" defer></script>\n</body>\n</html>\n"
+  },
+  {
+    "url": "https://jgkkiranastore.com/privacy",
+    "path": "/privacy",
+    "lastmod": "",
+    "title": "Privacy Policy | JGK Kirana Store",
+    "meta_description": "",
+    "canonical": "https://jgkkiranastore.com/privacy",
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "Privacy Policy"
+      },
+      {
+        "tag": "h2",
+        "text": "What we collect"
+      },
+      {
+        "tag": "h2",
+        "text": "How we use it"
+      },
+      {
+        "tag": "h2",
+        "text": "Who we share it with"
+      },
+      {
+        "tag": "h2",
+        "text": "Cookies"
+      },
+      {
+        "tag": "h2",
+        "text": "How long we keep it"
+      },
+      {
+        "tag": "h2",
+        "text": "Your choices"
+      },
+      {
+        "tag": "h2",
+        "text": "Delete your account"
+      },
+      {
+        "tag": "h2",
+        "text": "Children"
+      },
+      {
+        "tag": "h2",
+        "text": "Changes"
+      },
+      {
+        "tag": "h2",
+        "text": "Contact"
+      }
+    ],
+    "text_content": "Privacy Policy\nLast updated: November 2026\nThis policy explains what information JGK Kirana Store (\"we\") collects when you use this website, and how we use it.\nWhat we collect\nOrder details:\nyour name, mobile number, delivery address, landmark and pincode, the items you order and any note you add.\nDelivery location:\nthe exact map location of your delivery address, taken from your phone's GPS (only when you tap “Use my current location” and allow it) or from the pin you place on the map. It is saved with your address and order so our delivery person can reach your door. Maps are shown using OpenStreetMap; when you search a place on the map, the search text is sent to the Photon map search service.\nLogin:\nif you log in, your mobile number is verified with a one-time code sent on WhatsApp (through Meta's WhatsApp Business Platform).\nSaved addresses, wishlist, cart and reward points\nlinked to your number or to this browser.\nBasic usage data:\npages and products viewed, searches and cart activity, linked to a random visitor ID stored in a cookie on your device. We do not use advertising trackers.\nNotifications:\nonly if you allow them. In our Android app (JGK Kirana) we keep a notification token from Google Firebase Cloud Messaging, along with the pincode and area you chose, so we can send order updates and offers for your area. You can turn notifications off any time in your phone settings.\nHow we use it\nTo deliver your order, call or WhatsApp you about it, and print your bill.\nTo prevent fake orders and misuse.\nTo give reward points, offers and order history.\nTo understand which products people look for, so we can stock them.\nWho we share it with\nWe do not sell your data. Your name, number and address are seen only by our store staff and delivery person. Our website is hosted on Cloudflare, map tiles come from OpenStreetMap, login codes are delivered by WhatsApp (Meta), and app notifications are delivered by Google Firebase. These services process data only to provide their service to us.\nCookies\nWe use cookies only to keep you logged in, remember your cart and count visits. You can clear them in your browser at any time.\nHow long we keep it\nOrder records are kept for our accounts and tax records. You can ask us to delete your account, saved addresses and reward points at any time.\nYour choices\nTo see, correct or delete your information, message or call us using the details below. We will act on it within 7 days.\nDelete your account\nYou can ask us to delete your account and data at any time, from the website or the app. See\nhow to delete your account\n.\nChildren\nThis website is meant for adults placing household orders.\nChanges\nIf this policy changes, the new version will be posted on this page.\nContact\nJGK Kirana Store\nCycle Market, Nai Sarak, Clock Tower, Jodhpur\nPhone: +91 9829083553\nWhatsApp:\n+919829083553",
+    "html": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Privacy Policy | JGK Kirana Store</title><link rel=\"canonical\" href=\"https://jgkkiranastore.com/privacy\"><link rel=\"icon\" href=\"/icons/favicon.png\">\n<style>body{margin:0;font:15px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1d2a22;background:#f6f6f1}header{background:#0f3d26;color:#fff;padding:14px 18px;display:flex;align-items:center;gap:10px}header img{height:34px;background:#fff;border-radius:8px;padding:3px}header a{color:#fff;text-decoration:none;font-weight:700}.wbtn{display:inline-block;background:#1d8a4a;color:#fff!important;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:12px}ol{padding-left:20px}main{max-width:760px;margin:0 auto;padding:18px}article{background:#fff;border-radius:16px;padding:20px 22px;box-shadow:0 1px 3px rgba(0,0,0,.06)}h1{font-size:24px;margin:0 0 4px}h2{font-size:17px;margin:22px 0 6px}ul{padding-left:20px}small{color:#6b756f}a{color:#1d8a4a}.bk{display:inline-block;margin-top:16px;font-weight:700}</style></head>\n<body><header><img src=\"/logo.webp\" alt=\"\"><a href=\"/\">JGK Kirana Store</a></header><main><article><h1>Privacy Policy</h1><small>Last updated: November 2026</small><p>This policy explains what information JGK Kirana Store (\"we\") collects when you use this website, and how we use it.</p>\n<h2>What we collect</h2><ul><li><b>Order details:</b> your name, mobile number, delivery address, landmark and pincode, the items you order and any note you add.</li>\n<li><b>Delivery location:</b> the exact map location of your delivery address, taken from your phone's GPS (only when you tap “Use my current location” and allow it) or from the pin you place on the map. It is saved with your address and order so our delivery person can reach your door. Maps are shown using OpenStreetMap; when you search a place on the map, the search text is sent to the Photon map search service.</li>\n<li><b>Login:</b> if you log in, your mobile number is verified with a one-time code sent on WhatsApp (through Meta's WhatsApp Business Platform).</li>\n<li><b>Saved addresses, wishlist, cart and reward points</b> linked to your number or to this browser.</li>\n<li><b>Basic usage data:</b> pages and products viewed, searches and cart activity, linked to a random visitor ID stored in a cookie on your device. We do not use advertising trackers.</li>\n<li><b>Notifications:</b> only if you allow them. In our Android app (JGK Kirana) we keep a notification token from Google Firebase Cloud Messaging, along with the pincode and area you chose, so we can send order updates and offers for your area. You can turn notifications off any time in your phone settings.</li></ul>\n<h2>How we use it</h2><ul><li>To deliver your order, call or WhatsApp you about it, and print your bill.</li><li>To prevent fake orders and misuse.</li><li>To give reward points, offers and order history.</li><li>To understand which products people look for, so we can stock them.</li></ul>\n<h2>Who we share it with</h2><p>We do not sell your data. Your name, number and address are seen only by our store staff and delivery person. Our website is hosted on Cloudflare, map tiles come from OpenStreetMap, login codes are delivered by WhatsApp (Meta), and app notifications are delivered by Google Firebase. These services process data only to provide their service to us.</p>\n<h2>Cookies</h2><p>We use cookies only to keep you logged in, remember your cart and count visits. You can clear them in your browser at any time.</p>\n<h2>How long we keep it</h2><p>Order records are kept for our accounts and tax records. You can ask us to delete your account, saved addresses and reward points at any time.</p>\n<h2>Your choices</h2><p>To see, correct or delete your information, message or call us using the details below. We will act on it within 7 days.</p>\n<h2>Delete your account</h2><p>You can ask us to delete your account and data at any time, from the website or the app. See <a href=\"/delete-account\">how to delete your account</a>.</p>\n<h2>Children</h2><p>This website is meant for adults placing household orders.</p>\n<h2>Changes</h2><p>If this policy changes, the new version will be posted on this page.</p><h2>Contact</h2><p><b>JGK Kirana Store</b><br>Cycle Market, Nai Sarak, Clock Tower, Jodhpur<br>Phone: +91 9829083553<br>WhatsApp: <a href=\"https://wa.me/919829083553\">+919829083553</a></p></article><a class=\"bk\" href=\"/\">← Back to shopping</a> · <a class=\"bk\" href=\"/terms\">Terms & Conditions</a> · <a class=\"bk\" href=\"/delete-account\">Delete account</a></main></body></html>"
+  },
+  {
+    "url": "https://jgkkiranastore.com/terms",
+    "path": "/terms",
+    "lastmod": "",
+    "title": "Terms & Conditions | JGK Kirana Store",
+    "meta_description": "",
+    "canonical": "https://jgkkiranastore.com/terms",
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "Terms & Conditions"
+      },
+      {
+        "tag": "h2",
+        "text": "Orders"
+      },
+      {
+        "tag": "h2",
+        "text": "Prices & payment"
+      },
+      {
+        "tag": "h2",
+        "text": "Delivery"
+      },
+      {
+        "tag": "h2",
+        "text": "Returns & refunds"
+      },
+      {
+        "tag": "h2",
+        "text": "Coupons & reward points"
+      },
+      {
+        "tag": "h2",
+        "text": "Website use"
+      },
+      {
+        "tag": "h2",
+        "text": "Law"
+      },
+      {
+        "tag": "h2",
+        "text": "Contact"
+      }
+    ],
+    "text_content": "Terms & Conditions\nLast updated: November 2026\nBy placing an order on this website you agree to these terms.\nOrders\nWe deliver only to the pincodes listed on the website, in Jodhpur.\nWe may call you to confirm an order. We may cancel orders that look fake, have a wrong address or number, or cannot be confirmed.\nIf an item is out of stock, we will remove it or offer a replacement with your consent, and the bill will be adjusted.\nPrices & payment\nPrices and offers can change without notice. The price shown at the time you place the order applies.\nPayment is cash on delivery or UPI at the door. Khata (pay later) is only for customers we approve.\nDelivery\nDelivery slots are a target time. Delays can happen due to weather, traffic or high demand, and we will keep you informed.\nReturns & refunds\nDamaged, expired or wrong items can be returned at the door. Other complaints must reach us on WhatsApp within 24 hours of delivery. Opened seal-packs cannot be exchanged. Refunds are given on your next delivery, at the store, or adjusted in your khata.\nCoupons & reward points\nCoupons and reward points have no cash value and cannot be transferred.\nReward points can be used only as shown at checkout and only by the logged-in owner of the number.\nWe may change or end coupons and the rewards program, and may remove points earned through cancelled or misused orders.\nWebsite use\nPlease do not misuse the website, place false orders or try to break its security. Product photos are for reference; packaging may vary.\nLaw\nThese terms are governed by the laws of India. Courts in Jodhpur, Rajasthan have jurisdiction.\nContact\nJGK Kirana Store\nCycle Market, Nai Sarak, Clock Tower, Jodhpur\nPhone: +91 9829083553\nWhatsApp:\n+919829083553",
+    "html": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Terms & Conditions | JGK Kirana Store</title><link rel=\"canonical\" href=\"https://jgkkiranastore.com/terms\"><link rel=\"icon\" href=\"/icons/favicon.png\">\n<style>body{margin:0;font:15px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1d2a22;background:#f6f6f1}header{background:#0f3d26;color:#fff;padding:14px 18px;display:flex;align-items:center;gap:10px}header img{height:34px;background:#fff;border-radius:8px;padding:3px}header a{color:#fff;text-decoration:none;font-weight:700}.wbtn{display:inline-block;background:#1d8a4a;color:#fff!important;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:12px}ol{padding-left:20px}main{max-width:760px;margin:0 auto;padding:18px}article{background:#fff;border-radius:16px;padding:20px 22px;box-shadow:0 1px 3px rgba(0,0,0,.06)}h1{font-size:24px;margin:0 0 4px}h2{font-size:17px;margin:22px 0 6px}ul{padding-left:20px}small{color:#6b756f}a{color:#1d8a4a}.bk{display:inline-block;margin-top:16px;font-weight:700}</style></head>\n<body><header><img src=\"/logo.webp\" alt=\"\"><a href=\"/\">JGK Kirana Store</a></header><main><article><h1>Terms & Conditions</h1><small>Last updated: November 2026</small><p>By placing an order on this website you agree to these terms.</p>\n<h2>Orders</h2><ul><li>We deliver only to the pincodes listed on the website, in Jodhpur.</li><li>We may call you to confirm an order. We may cancel orders that look fake, have a wrong address or number, or cannot be confirmed.</li><li>If an item is out of stock, we will remove it or offer a replacement with your consent, and the bill will be adjusted.</li></ul>\n<h2>Prices & payment</h2><ul><li>Prices and offers can change without notice. The price shown at the time you place the order applies.</li><li>Payment is cash on delivery or UPI at the door. Khata (pay later) is only for customers we approve.</li></ul>\n<h2>Delivery</h2><p>Delivery slots are a target time. Delays can happen due to weather, traffic or high demand, and we will keep you informed.</p>\n<h2>Returns & refunds</h2><p>Damaged, expired or wrong items can be returned at the door. Other complaints must reach us on WhatsApp within 24 hours of delivery. Opened seal-packs cannot be exchanged. Refunds are given on your next delivery, at the store, or adjusted in your khata.</p>\n<h2>Coupons & reward points</h2><ul><li>Coupons and reward points have no cash value and cannot be transferred.</li><li>Reward points can be used only as shown at checkout and only by the logged-in owner of the number.</li><li>We may change or end coupons and the rewards program, and may remove points earned through cancelled or misused orders.</li></ul>\n<h2>Website use</h2><p>Please do not misuse the website, place false orders or try to break its security. Product photos are for reference; packaging may vary.</p>\n<h2>Law</h2><p>These terms are governed by the laws of India. Courts in Jodhpur, Rajasthan have jurisdiction.</p><h2>Contact</h2><p><b>JGK Kirana Store</b><br>Cycle Market, Nai Sarak, Clock Tower, Jodhpur<br>Phone: +91 9829083553<br>WhatsApp: <a href=\"https://wa.me/919829083553\">+919829083553</a></p></article><a class=\"bk\" href=\"/\">← Back to shopping</a> · <a class=\"bk\" href=\"/privacy\">Privacy Policy</a> · <a class=\"bk\" href=\"/delete-account\">Delete account</a></main></body></html>"
+  },
+  {
+    "url": "https://jgkkiranastore.com/delete-account",
+    "path": "/delete-account",
+    "lastmod": "",
+    "title": "Delete your account | JGK Kirana Store",
+    "meta_description": "",
+    "canonical": "https://jgkkiranastore.com/delete-account",
+    "headings": [
+      {
+        "tag": "h1",
+        "text": "Delete your account"
+      },
+      {
+        "tag": "h2",
+        "text": "How to ask"
+      },
+      {
+        "tag": "h2",
+        "text": "What we delete"
+      },
+      {
+        "tag": "h2",
+        "text": "What we keep, and for how long"
+      },
+      {
+        "tag": "h2",
+        "text": "Only want to stop messages?"
+      },
+      {
+        "tag": "h2",
+        "text": "Contact"
+      }
+    ],
+    "text_content": "Delete your account\nLast updated: November 2026\nYou can ask JGK Kirana Store to delete your account and personal data at any time. This works for customers of our website\njgkkiranastore.com\nand our Android app\nJGK Kirana\n.\nHow to ask\nSend us a WhatsApp message on\n+919829083553\nfrom your registered mobile number, saying\n\"Please delete my account\"\n. You can also call us on +91 9829083553.\nWe confirm it is your number (we may call you back once).\nWe delete your data within\n7 days\nand message you when it is done.\n💬 Ask on WhatsApp to delete my account\nWhat we delete\nYour login and profile (name, mobile number)\nSaved addresses\nReward points and coupons linked to your number\nWishlist and cart\nApp notification token and saved pincode/area\nWhat we keep, and for how long\nBills and order records (items, amount, date) are kept for our accounts and tax records, as required by Indian law, for up to 8 years. They are not used for marketing.\nAny khata (pay later) amount that is still due stays on record until it is settled.\nOnly want to stop messages?\nTo stop notifications, turn them off in your phone settings (Settings → Apps → JGK Kirana → Notifications). To stop offer messages on WhatsApp, reply STOP or tell us.\nContact\nJGK Kirana Store\nCycle Market, Nai Sarak, Clock Tower, Jodhpur\nPhone: +91 9829083553\nWhatsApp:\n+919829083553",
+    "html": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Delete your account | JGK Kirana Store</title><link rel=\"canonical\" href=\"https://jgkkiranastore.com/delete-account\"><link rel=\"icon\" href=\"/icons/favicon.png\">\n<style>body{margin:0;font:15px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1d2a22;background:#f6f6f1}header{background:#0f3d26;color:#fff;padding:14px 18px;display:flex;align-items:center;gap:10px}header img{height:34px;background:#fff;border-radius:8px;padding:3px}header a{color:#fff;text-decoration:none;font-weight:700}.wbtn{display:inline-block;background:#1d8a4a;color:#fff!important;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:12px}ol{padding-left:20px}main{max-width:760px;margin:0 auto;padding:18px}article{background:#fff;border-radius:16px;padding:20px 22px;box-shadow:0 1px 3px rgba(0,0,0,.06)}h1{font-size:24px;margin:0 0 4px}h2{font-size:17px;margin:22px 0 6px}ul{padding-left:20px}small{color:#6b756f}a{color:#1d8a4a}.bk{display:inline-block;margin-top:16px;font-weight:700}</style></head>\n<body><header><img src=\"/logo.webp\" alt=\"\"><a href=\"/\">JGK Kirana Store</a></header><main><article><h1>Delete your account</h1><small>Last updated: November 2026</small><p>You can ask JGK Kirana Store to delete your account and personal data at any time. This works for customers of our website <b>jgkkiranastore.com</b> and our Android app <b>JGK Kirana</b>.</p>\n<h2>How to ask</h2><ol><li>Send us a WhatsApp message on <a href=\"https://wa.me/919829083553?text=Please%20delete%20my%20JGK%20account.%20My%20registered%20mobile%20number%20is%3A%20\">+919829083553</a> from your registered mobile number, saying <b>\"Please delete my account\"</b>. You can also call us on +91 9829083553.</li>\n<li>We confirm it is your number (we may call you back once).</li><li>We delete your data within <b>7 days</b> and message you when it is done.</li></ol>\n<p><a class=\"wbtn\" href=\"https://wa.me/919829083553?text=Please%20delete%20my%20JGK%20account.%20My%20registered%20mobile%20number%20is%3A%20\">💬 Ask on WhatsApp to delete my account</a></p>\n<h2>What we delete</h2><ul><li>Your login and profile (name, mobile number)</li><li>Saved addresses</li><li>Reward points and coupons linked to your number</li><li>Wishlist and cart</li><li>App notification token and saved pincode/area</li></ul>\n<h2>What we keep, and for how long</h2><ul><li>Bills and order records (items, amount, date) are kept for our accounts and tax records, as required by Indian law, for up to 8 years. They are not used for marketing.</li><li>Any khata (pay later) amount that is still due stays on record until it is settled.</li></ul>\n<h2>Only want to stop messages?</h2><p>To stop notifications, turn them off in your phone settings (Settings → Apps → JGK Kirana → Notifications). To stop offer messages on WhatsApp, reply STOP or tell us.</p><h2>Contact</h2><p><b>JGK Kirana Store</b><br>Cycle Market, Nai Sarak, Clock Tower, Jodhpur<br>Phone: +91 9829083553<br>WhatsApp: <a href=\"https://wa.me/919829083553\">+919829083553</a></p></article><a class=\"bk\" href=\"/\">← Back to shopping</a> · <a class=\"bk\" href=\"/privacy\">Privacy Policy</a> · <a class=\"bk\" href=\"/terms\">Terms & Conditions</a></main></body></html>"
+  }
+]
