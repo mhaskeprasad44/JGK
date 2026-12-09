@@ -110,7 +110,7 @@ router.get("/p/:slug", (req, res) => {
   const specsHtml = Object.entries(specs)
     .map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`)
     .join("");
-  const variantsHtml = variants.map((v) => `<li>${esc(v.label)} — ₹${v.price}</li>`).join("");
+  const variantsHtml = variants.map((v) => `<li>${esc(v.label)} - ₹${v.price}</li>`).join("");
 
   const mainContent = `
     <article class="seo-plain" style="padding:16px;max-width:720px;margin:0 auto">
@@ -148,7 +148,7 @@ router.get("/c/:slug", (req, res) => {
   );
   const origin = `${req.protocol}://${req.get("host")}`;
   const canonical = `${origin}/c/${cat.slug}`;
-  const listHtml = prods.map((p) => `<li><a href="/p/${esc(p.slug)}">${esc(p.name)}</a> — ₹${p.price}</li>`).join("");
+  const listHtml = prods.map((p) => `<li><a href="/p/${esc(p.slug)}">${esc(p.name)}</a> - ₹${p.price}</li>`).join("");
 
   const mainContent = `
     <section class="seo-plain" style="padding:16px;max-width:720px;margin:0 auto">
@@ -238,7 +238,7 @@ const POLICY_PAGES = {
     title: `About Us | ${store.name}`,
     body: `
       <h1>About ${esc(store.name)}</h1>
-      <p><strong>${esc(store.name)}</strong> is your trusted neighbourhood kirana store online—delivering 1,230+ daily groceries, staples, pure oils &amp; desi ghee, spices, dry fruits, personal care, and Ayurvedic essentials.</p>
+      <p><strong>${esc(store.name)}</strong> is your trusted neighbourhood kirana store online, delivering 1,230+ daily groceries, staples, pure oils &amp; desi ghee, spices, dry fruits, personal care, and Ayurvedic essentials.</p>
       <h2>Store Details</h2>
       <ul>
         <li><strong>Registered Name:</strong> ${esc(store.name)}</li>

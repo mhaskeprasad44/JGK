@@ -180,7 +180,7 @@
                 <thead><tr><th>Product</th><th>Pack</th><th>Price</th><th>Stock Left</th></tr></thead>
                 <tbody>
                   ${STATS.low_stock_products
-                    .map((lp) => `<tr><td><b>${esc(lp.name)}</b></td><td>${esc(lp.pack_size || "—")}</td><td>₹${lp.price}</td><td><span class="badge danger">${lp.stock_qty}</span></td></tr>`)
+                    .map((lp) => `<tr><td><b>${esc(lp.name)}</b></td><td>${esc(lp.pack_size || ", ")}</td><td>₹${lp.price}</td><td><span class="badge danger">${lp.stock_qty}</span></td></tr>`)
                     .join("")}
                 </tbody>
               </table></div>`
@@ -330,12 +330,12 @@
                 <td>
                   <div style="display:flex;align-items:center;gap:10px">
                     <img src="${esc((p.images && p.images[0]) || "")}" alt="" style="width:38px;height:38px;object-fit:contain;border-radius:6px;background:#f8faf9">
-                    <div><b>${esc(p.name)}</b><br><small style="color:var(--muted)">${esc(p.brand || "—")} &bull; ${esc(p.pack_size || "Std")}</small></div>
+                    <div><b>${esc(p.name)}</b><br><small style="color:var(--muted)">${esc(p.brand || ", ")} &bull; ${esc(p.pack_size || "Std")}</small></div>
                   </div>
                 </td>
                 <td>${esc(p.category)}</td>
                 <td><b>₹${p.price}</b></td>
-                <td>${p.mrp ? `₹${p.mrp}` : "—"}</td>
+                <td>${p.mrp ? `₹${p.mrp}` : ", "}</td>
                 <td>${p.stock_qty ?? 100}</td>
                 <td>
                   <div style="display:flex;gap:6px">
@@ -513,7 +513,7 @@
                 (cb) => `<tr>
                   <td><b>${esc(cb.name)}</b><br><small>${esc(cb.tagline)}</small></td>
                   <td><b>₹${cb.price}</b></td>
-                  <td>${cb.mrp ? `₹${cb.mrp}` : "—"}</td>
+                  <td>${cb.mrp ? `₹${cb.mrp}` : ", "}</td>
                   <td>${(cb.items || []).length} items</td>
                   <td><button class="btn sm danger" type="button" onclick="window.__delCombo(${cb.id})">Delete</button></td>
                 </tr>`
@@ -606,8 +606,8 @@
               .map(
                 (c) => `<tr>
                   <td><b>${esc(c.name)}</b></td>
-                  <td>${esc(c.phone || "—")}</td>
-                  <td>${esc(c.email || "—")}</td>
+                  <td>${esc(c.phone || ", ")}</td>
+                  <td>${esc(c.email || ", ")}</td>
                   <td><span class="badge">${c.registered ? "Registered" : "Guest"}</span></td>
                   <td>${c.order_count}</td>
                   <td><b>₹${c.total_spent}</b></td>

@@ -531,7 +531,7 @@
               </div>
               <small style="color:#5d6b63">${esc(o.created_at)} &bull; ${esc(o.payment_method)} &bull; Total: <b>₹${o.total}</b></small>
               <ul style="margin:8px 0 0;padding-left:18px;font-size:13px">
-                ${(o.items || []).map((it) => `<li>${esc(it.name)} (${esc(it.variant || "Std")}) × ${it.qty} — ₹${it.price * it.qty}</li>`).join("")}
+                ${(o.items || []).map((it) => `<li>${esc(it.name)} (${esc(it.variant || "Std")}) × ${it.qty} - ₹${it.price * it.qty}</li>`).join("")}
               </ul>
             </div>
           `
@@ -605,7 +605,7 @@
                      ${variants
                        .map(
                          (v, idx) =>
-                           `<button type="button" class="variant-pill ${v.label === varLabel ? "active" : ""}" data-pvidx="${idx}">${esc(v.label)} — ₹${v.price}</button>`
+                           `<button type="button" class="variant-pill ${v.label === varLabel ? "active" : ""}" data-pvidx="${idx}">${esc(v.label)} - ₹${v.price}</button>`
                        )
                        .join("")}
                    </div>
@@ -624,7 +624,7 @@
                      <button type="button" onclick="window.__changeQty('product','${esc(p.slug)}','${esc(varLabel)}',1)">+</button>
                    </div>
                    <button class="pill-btn primary" type="button" onclick="document.getElementById('cartBtn').click()">View Cart →</button>`
-                : `<button class="pill-btn primary" id="prodPageAddBtn" type="button" style="padding:12px 26px;font-size:15px">${ICON_CART} Add to Cart — ₹${activePrice}</button>`
+                : `<button class="pill-btn primary" id="prodPageAddBtn" type="button" style="padding:12px 26px;font-size:15px">${ICON_CART} Add to Cart - ₹${activePrice}</button>`
             }
             <button class="pill-btn" type="button" onclick="window.__toggleWish('${esc(p.slug)}')">${ICON_HEART} ${saved ? "Saved in List" : "Save to List"}</button>
           </div>
@@ -1097,7 +1097,7 @@
         </div>
         <small style="color:var(--muted)">${esc(o.created_at)} &bull; ${esc(o.payment_method)} &bull; Total: <b>₹${o.total}</b></small>
         <ul style="margin:8px 0 0;padding-left:18px;font-size:13px">
-          ${(o.items || []).map((it) => `<li>${esc(it.name)} (${esc(it.variant || "Std")}) × ${it.qty} — ₹${it.price * it.qty}</li>`).join("")}
+          ${(o.items || []).map((it) => `<li>${esc(it.name)} (${esc(it.variant || "Std")}) × ${it.qty} - ₹${it.price * it.qty}</li>`).join("")}
         </ul>
       </div>
     `;
@@ -1332,7 +1332,7 @@
     if (route === "delivery") {
       app.innerHTML = `
         <div class="dash-card">
-          <h1>Delivery &amp; Returns — Pune &amp; Nearby Areas</h1>
+          <h1>Delivery &amp; Returns - Pune &amp; Nearby Areas</h1>
           <p>We offer same-day delivery across Pune, Pimpri-Chinchwad, Wakad, Hinjewadi, Baner, Kothrud, Hadapsar, and Viman Nagar.</p>
           <ul>
             <li>Free delivery on orders above ₹499 (₹25 standard fee below ₹499).</li>
